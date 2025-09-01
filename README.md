@@ -1,6 +1,11 @@
 # Weather App
 
 A beautiful, animated weather application with 7-day forecast, weather animations, and dark/light theme toggle.
+[![Launch App](https://img.shields.io/badge/🚀%20Launch%20App-Live%20Demo-blue?style=for-the-badge&logo=github)](https://amazeabhi.github.io/weather-app/)
+
+## 🌟 Live Demo
+
+**[👉 Try the Weather App Now](https://amazeabhi.github.io/weather-app/)**
 
 ## Features
 
@@ -80,3 +85,4 @@ You can easily customize the app by modifying:
 ## License
 
 This project is open source and available under the MIT License.
+
